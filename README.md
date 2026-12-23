@@ -102,9 +102,8 @@ Or simply visit the **[Live Demo](https://sruthyrajesh.github.io/JyothiRoute/jyo
 
 ## 👩‍💻 About the Builder
 
-**Sruthy Rajesh** · Solo Founder · Incoming MBA Student · Kerala
-
-> *"As a woman from Kerala, I have experienced the fear of waiting alone at a bus stop at night. I have seen women miss opportunities because they did not feel safe commuting. Kerala deserves better — and JyothiRoute is my answer."*
+Sruthy Rajesh · MBA student (Finance & Marketing), Kerala
+Builder of JyothiRoute, a single-file commute-safety prototype for women in Kerala, built for the OneJourney Mobility Hackathon 2026.. Working on business finance, FP&A and product thinking.
 
 ---
 
